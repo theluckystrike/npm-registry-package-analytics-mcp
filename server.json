@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/npm-registry-package-analytics-mcp",
   "title": "npm Registry & Package Analytics MCP",
   "description": "Live npm Registry metadata, weekly downloads, download ranges, package search, and deprecations.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/npm-registry-package-analytics-mcp",
     "source": "github"
